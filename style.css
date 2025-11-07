@@ -1,0 +1,345 @@
+/* =========================================================
+   ESTILOS GENERALES
+   ========================================================= */
+html {
+    overflow-y: scroll;
+}
+
+body {
+    background-image: url('Imagenes/fondo.jpg');
+    background-repeat: repeat;
+    background-attachment: fixed;
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+    line-height: 2;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column; 
+    align-items: center
+}
+
+h1 {
+    display: inline-block;
+    text-align: center;
+    font-size: 36px;
+    font-weight: bold;
+    text-shadow: 2px 2px  rgba(0,0,0,0.5);
+    color: #FFF8E1;
+    margin-top: 20px;
+    background-color: #bc5c298e;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    padding: 10px 20px;
+
+}
+
+.caja-info {
+    flex: 1 1 0;
+    background: #FFF8E1;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    color: #666; 
+    
+}
+
+.caja-info h2 {
+    margin-top: 0;
+    color: #333;
+}
+.caja-info img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+/* =========================================================
+    NAVBAR (común a todas las páginas)
+   ========================================================= */
+header {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+nav.navbar {
+    background-color: #333;
+    color: #fff;
+    padding: 10px 0;
+    display: flex;
+    align-items: center;
+    position: relative;
+    height: 90px;
+    padding-bottom: 0px;                                      
+}
+.logo-chadBurguer {
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.logo-image {
+    height: 100px; 
+    width: auto; 
+    z-index: 10;
+}
+
+nav.navbar ul.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding-bottom: 10px;
+    width: 100%;
+}
+
+nav.navbar ul.nav-links li {
+    margin: 0 60px;
+}
+
+nav.navbar ul.nav-links li a {
+    color: #df9322;
+    font-size: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav.navbar ul.nav-links li a:hover {
+    text-decoration: underline;
+}
+
+
+
+/* =========================================================
+   INDEX.HTML
+   ========================================================= */
+
+/* ---- Carrusel ---- */
+.carousel-container {
+    position: relative;
+    max-width: 800px; 
+    height: 500px;   
+    margin: 30px auto; 
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+#carousel-image { 
+    width: 100%;    
+    height: 100%;   
+    display: block;
+    border-radius: 5px;
+    object-fit: fill; 
+}
+
+.carousel-button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    font-size: 24px;
+    line-height: 1;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    z-index: 10;
+    border-radius: 50%; 
+}
+
+.carousel-button:hover {
+    background: rgba(0, 0, 0, 0.8);
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+/* ---- Sección de columnas ---- */
+.article-content {
+    display: flex;
+    justify-content: space-between;
+    margin: 40px auto;
+    max-width: 1000px;
+    gap: 20px;
+}
+
+
+@media (max-width: 768px) {
+    .article-content {
+        flex-direction: column;
+    }
+}
+
+/* 
+   ARTICULOS.HTML
+*/
+
+/* =========================================================
+   CONTACTO.HTML
+   ========================================================= */
+
+/* ---- Formulario ---- */
+form {
+    border: 3px solid #df9322;
+    border-radius: 20px;
+    padding: 20px;
+    box-sizing: border-box;
+    background: #f8f8ff;
+    box-shadow: 4px 8px #df9322;
+    width: 350px;
+    margin: 0 auto;           
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 6px;
+    color: #000000;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 5px;
+    box-sizing: border-box;
+    border: none;
+    border-bottom: 2px solid #df9322;
+    outline: none;
+    background: #FFF8E1;
+}
+
+.botones {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 20px;
+    padding: 10px 20px;
+}
+
+.boton {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    color: rgb(255, 255, 255);
+    background-color: #df9322;
+}
+
+.boton:hover {
+    background-color: #333333;           
+}
+
+.contact-header {
+    justify-content: center;
+    text-align: center;
+    color: #FFF8E1;
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+/* =========================================================
+   CONTACTO.HTML - Datos Enviados
+   ========================================================= */
+#resultados {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #FFF8E1;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+#resultados h3 {
+    color: #333;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #df9322;
+    padding-bottom: 5px;
+}
+
+.dato-enviado {
+    background-color: #FFF8E1;
+    padding: 15px;
+    margin: 10px 0;
+    border-left: 4px solid #df9322;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.dato-enviado p {
+    margin: 5px 0;
+    color: #333;
+}
+
+.dato-enviado strong {
+    color: #df9322;
+    font-weight: bold;
+}
+
+
+/* =========================================================
+    FOOTER
+   ========================================================= */
+footer {
+    background-color: #333; 
+    color: #FFF8E1;        
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: auto; 
+    width: 100%;
+    box-sizing: border-box; 
+}
+
+.social-icons {
+    margin-bottom: 25px;
+    display: flex; 
+    align-items: center;
+    justify-content: center;
+    padding: 0 10%; 
+}
+
+
+.social-icons::before,
+.social-icons::after {
+    content: '';
+    flex: 1;
+    max-width: 300px; 
+    height: 1px;
+    background-color: #df9322; 
+    opacity: 0.5; 
+}
+
+.social-icons a {
+    color: #df9322; 
+    font-size: 28px;  
+    text-decoration: none;
+    margin: 0 20px; 
+    transition: color 0.3s; 
+}
+
+.social-icons a:hover {
+    color: #FFF8E1; 
+}
+
+.footer-logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #FFF8E1;
+    margin-bottom: 10px;
+    font-family: Arial, sans-serif; 
+}
+
+footer p {
+    margin: 0;
+    font-size: 14px;
+    opacity: 0.7; 
+}

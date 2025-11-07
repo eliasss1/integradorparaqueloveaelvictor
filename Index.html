@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina Principal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="Index.html" class="Logo-chadBurguer">
+                <img src="Imagenes/logo.png" alt="Logo de CHADburguer" class="logo-image">
+            </a>
+                <ul class ="nav-links">
+                    <li><a href="Index.html">Inicio</a></li>
+                    <li><a href="Articulos.html">Articulos</a></li>
+                    <li><a href="Contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <h1>Bienvenidos a CHADburguer</h1>
+        <div class="carousel-container">
+            
+            <img id="carousel-image" src="" alt="Imagen del carrusel">
+            
+            <button class="carousel-button prev" id="prev-button">‹</button>
+            <button class="carousel-button next" id="next-button">›</button>
+        </div>
+        
+        <div class="article-content">
+            <div class="caja-info column"><h2>🍔Quienes somos?</h2><p>Somos Chadburger, una hamburguesería artesanal de 
+                Villa Mercedes. Nacimos con la idea de hacer hamburguesas de verdad: carne fresca, pan casero y papas 
+                recién cortadas. Nos apasiona la comida, la música y el buen ambiente.
+                 No somos una cadena: somos gente que ama cocinar y compartir.
+            </p></div>
+            <div class="caja-info column"><h2>🔥Qué nos diferencia</h2><p>En Chadburger no buscamos ser los más grandes,
+                 sino los más auténticos.
+             Cocinamos con ingredientes de calidad, sin apuro, y con un toque casero que se nota.
+             Nuestro menú combina lo clásico con ideas nuevas, siempre con nuestro estilo propio: contundente, sabroso y sin vueltas.</p></div>
+            <div class="caja-info column"><h2>🥤Dónde encontrarnos</h2><p>Hacemos delivery en Villa Mercedes y también participamos en eventos locales.
+Seguí nuestras redes para enterarte de las próximas fechas o nuevos lanzamientos 🍟
+¡Te esperamos para compartir una buena burger y mejor onda!</p></div>
+            </div>
+        </section>
+
+        <section class="info">
+            <h1>CHADburguer</h1>
+            <p>ricas hamburguesas</p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="social-icons">
+        <a href="https://wa.me/+5492657355728" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="https://instagram.com/chad.burger.vm" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+    </div>
+    
+    <div class="footer-logo">
+        CHADburguer
+    </div>
+    
+    <p>&copy; 2025 Chadburguer. Todos los derechos reservados.</p>
+</footer>
+
+    
+  <script>
+        
+        const imageURLs = [
+            'Imagenes/IMG_0063.JPG', 
+            'Imagenes/IMG_0074.JPG', 
+            'Imagenes/IMG_0098.JPG', 
+            'Imagenes/IMG_0110.JPG'  
+        ];
+
+        
+        let currentIndex = 0;
+        const carouselImage = document.getElementById('carousel-image');
+        const prevButton = document.getElementById('prev-button');
+        const nextButton = document.getElementById('next-button');
+        const totalImages = imageURLs.length;
+
+       
+        function showImage(index) {
+            
+            carouselImage.src = imageURLs[index];
+            currentIndex = index;
+        }
+
+        
+        function nextImage() {
+            currentIndex = (currentIndex + 1) % totalImages;
+            showImage(currentIndex);
+        }
+
+        
+        function prevImage() {
+            
+            currentIndex = (currentIndex - 1 + totalImages) % totalImages;
+            showImage(currentIndex);
+        }
+
+     
+        prevButton.addEventListener('click', prevImage);
+        nextButton.addEventListener('click', nextImage);
+
+       
+        showImage(currentIndex);
+    </script>
+</body>
+</html>
